@@ -1,0 +1,5 @@
+{
+  "name": "Indian Market Backtester",
+  "description": "A professional backtesting tool for Indian stocks with customizable 1-minute breakout strategies.",
+  "requestFramePermissions": []
+}
